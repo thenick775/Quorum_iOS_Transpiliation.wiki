@@ -15,7 +15,7 @@ This "Send to iOS" button does a lot, but in essence this is what Quorum is doin
 * after all processing has finished, issues the gradle command to launch on a connected device/simulator
 
 In addition to this, the robovm gradle plugin is also exposed within the iOS folder through the gradle wrapper located there.
-Meaning that we can also manually issue the gradle command to launch on a connected device/simulator, being modified versions of these examples:
+Meaning that we can also manually issue the gradle command to launch on a connected device/simulator, shown below:
 
 ````    
     For a simulator run:
