@@ -8,4 +8,3 @@
 
 ### Wiki Items
  - Describe file structure and gradle/robovm configuration in depth
- - Provide resources for creation of signing certificates/team in Xcode
