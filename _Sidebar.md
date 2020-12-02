@@ -1,8 +1,8 @@
 # My menu
 * [Home][home]
 * [Creating and Running a Quorum Application][techdocs]
-* [Generating C/C++ Natives][natives]
 * [Running on a Physical Device][physdev]
+* [Generating C/C++ Natives][natives]
 * [Known Bugs][bugs]
 * [To Do][todo]
 * [Acknowledgements][ack]
