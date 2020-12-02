@@ -16,9 +16,10 @@ To set up automatic management of certificates and signing for a Quorum RoboVM p
   `app.id=org.quorumlanguage`
 * Select a `team`, `provisioning profile`, and `Signing Certificate`. Some of these may be generated and filled in when selecting a team.
 
+Sample screenshots:
 
-<p float="left">
-  <img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/xcodeblankproj.png" width="40%" >  
-  <img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/robovmprops.png" width="40%">
-</p>
+
+  <img align="left" src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/xcodeblankproj.png" width="40%" >   
+  <img align="right" src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/robovmprops.png" width="40%" style="float:right; padding-right:100px">
+
 
