@@ -25,7 +25,7 @@ This conflict motivated us to seek out a solution, the open source fork of RoboV
 <tr>
 <td>NF2</td>
 <td> Cmake</td>
-<td>This application is used for Xcode project generation, related to native C/C++ code base compilation</td>
+<td>This application is used for Xcode project generation, related to native C/C++ code base compilation. Current tested version: Cmake 3.18.4</td>
 </tr>
 <tr>
 <td>NF3</td>
