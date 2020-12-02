@@ -1,4 +1,4 @@
-# My menu
+# Table of Contents
 * [Home][home]
 * [Creating and Running a Quorum Application][techdocs]
 * [Running on a Physical Device][physdev]
