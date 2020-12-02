@@ -29,3 +29,16 @@ Meaning that we can also manually issue the gradle command to launch on a connec
     described further in the following page
 ````
 
+After running these commands, if specified your simulator is launched, and then the app is installed onto the specified device.
+
+Example screenshots:
+<div align="center">  
+
+Physics3D Sample Template |  Graphics2D Sample Template  |  Live Iphone Capture
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/Screen%20Shot%202020-10-30%20at%206.33.28%20PM.png" width="200"> |  <img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/Screen%20Shot%202020-10-30%20at%206.33.28%20PM-2.png" width="200"> |  <img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/liveiphonecapture.png" width="235">
+
+</div>
+
+Note: The live iPhone capture was created by taking a screenshot on my personal iPhone of the running application, where this was edited onto an iPhone X template
+
