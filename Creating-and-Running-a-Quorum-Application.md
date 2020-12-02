@@ -23,7 +23,8 @@ Meaning that we can also manually issue the gradle command to launch on a connec
 ````
 ````
     For a connected physical device run the following command,
-    note this requires a separate xcode project for code signing, described further in the following page:
+    note this requires a separate xcode project for code signing,
+    described further in the following page:
         ./gradlew ios:launchIOSDevice --info --stacktrace  
 ````
 
