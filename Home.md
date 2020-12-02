@@ -47,23 +47,5 @@ This conflict motivated us to seek out a solution, the open source fork of RoboV
 <td> iOS Version(s)</td>
 <td>We will be supporting iOS versions 9 - 14.</td>
 </tr>
-</tbody></table>
-<td> Cmake</td>
-<td>This application is used for Xcode project generation, related to native C/C++ code base compilation</td>
-</tr>
-<tr>
-<td>NF8</td>
-<td> Operating System</td>
-<td>Guaranteed support for OS X Catalina, and Big Sur</td>
-</tr>
-<tr>
-<td>NF10</td>
-<td> Java Version</td>
-<td>We will support bytecode transpilation for Java JDK 1.8, the same specification as Quorum outputs.</td>
-</tr>
-<tr>
-<td>NF15</td>
-<td> iOS Version(s)</td>
-<td>We will be supporting iOS versions 9 - 14.</td>
-</tr>
-</tbody></table>
+</tbody>
+</table>
