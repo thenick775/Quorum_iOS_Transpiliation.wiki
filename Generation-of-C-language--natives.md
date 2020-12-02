@@ -49,11 +49,13 @@ For a physical connected device:
     xcodebuild -project "allnativesv2.xcodeproj" -destination "platform=iOS,name=nick vancise's iPhone,OS=13.6"
 ```
 
+This is how Quorum Studio is generating these files under the hood, where this can also be achieved with the Cmake GUI application, in combination with opening the generated Xcode project and compiling manually.
+
 To fill out the destination flag, you can use these utilities to find which devices are installed, and their names:
 * `instruments -s devices`
 * `xcrun xctrace list devices`
 
-After running this command(s), the resulting static archive will be located in either `xcode_all_natives_v2allcmake/Debug-iphonesimulator` or `xcode_all_natives_v2allcmake/Debug-iphoneos` depending upon which type of device it was built for.
+After running this command(s) and compiling the source files, the resulting static archive will be located in either the `xcode_all_natives_v2allcmake/Debug-iphonesimulator` or `xcode_all_natives_v2allcmake/Debug-iphoneos` directory depending upon which type of device it was built for.
 
 Sample screenshot after generation:
 
