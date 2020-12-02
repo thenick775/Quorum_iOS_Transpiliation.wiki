@@ -26,7 +26,7 @@ Sample screenshots:
 
 Blank Xcode Project |  robovm.properties
 :-------------------------:|:-------------------------:
-<img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/xcodeblankproj.png" width="600px" >  |  <img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/robovmprops.png" width="550px" >
+<img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/xcodeblankproj.png" width="620px" >  |  <img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/robovmprops.png" width="550px" >
 
 </div>
 
