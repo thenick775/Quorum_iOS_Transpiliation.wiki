@@ -29,3 +29,16 @@ Blank Xcode Project |  robovm.properties
 </div>
 
 
+The signing identity and certificates can also be managed from the gradle script located within the iOS project subfolder, where this can be configured as follows for ipa creation:
+
+```
+robovm {
+    iosSignIdentity = "your signing identity"
+    iosProvisioningProfile = "your provisioning profile"
+    iosSkipSigning = false
+    stdoutFifo = ""
+    stderrFifo = ""
+}
+```
+
+
