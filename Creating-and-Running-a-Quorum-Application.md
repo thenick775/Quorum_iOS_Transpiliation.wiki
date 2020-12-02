@@ -22,9 +22,10 @@ Meaning that we can also manually issue the gradle command to launch on a connec
         ./gradlew ios:launchIPhoneSimulator --info --stacktrace
 ````
 ````
-    For a connected physical device run the following command,
-    note this requires a separate xcode project for code signing,
-    described further in the following page:
+    For a connected physical device run the following command:
         ./gradlew ios:launchIOSDevice --info --stacktrace  
+
+    note this requires a separate xcode project for code signing,
+    described further in the following page
 ````
 
