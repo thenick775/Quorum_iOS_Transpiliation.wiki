@@ -16,7 +16,7 @@ To set up automatic management of certificates and signing for a Quorum RoboVM p
   `app.id=org.quorumlanguage`
 * Select a `team`, `provisioning profile`, and `Signing Certificate`. Some of these may be generated and filled in when selecting a team.
   
-  A good reference on these code signing files and their generation is available [here](https://ioscodesigning.com/generating-code-signing-files/)
+  Note: A good reference on these code signing files and their generation is available [here](https://ioscodesigning.com/generating-code-signing-files/)
 
 Once this project has been created, and indexed by Xcode, when running the install on a physical device Xcode is now able to associate the bundle identifier to our app.id, allowing for automatic management of signing and certificates.
 
