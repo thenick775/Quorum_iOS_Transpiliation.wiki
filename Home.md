@@ -20,7 +20,7 @@ This conflict motivated us to seek out a solution, the open source fork of RoboV
 <tbody><tr>
 <td>NF1</td>
 <td> Xcode</td>
-<td>This application is used to sign the code for running on a real device, along with compilation of natives. It will link a signing certificate tied to an apple id, to the app id defined in the Robovm properties file. Current tested versions: Xcode 10 - 12.</td>
+<td>This application is used to sign the code for running on a real device, along with compilation of natives. It will link a signing certificate tied to an apple id, to the app id defined in the Robovm properties file. Current tested versions: Xcode 10 - 12</td>
 </tr>
 <tr>
 <td>NF2</td>
@@ -30,7 +30,7 @@ This conflict motivated us to seek out a solution, the open source fork of RoboV
 <tr>
 <td>NF3</td>
 <td> Java Version</td>
-<td>We will support bytecode transpilation for Java JDK 1.8, the same specification as Quorum outputs.</td>
+<td>We will support bytecode transpilation for Java JDK 1.8, the same specification as Quorum outputs</td>
 </tr>
 <tr>
 <td>NF4</td>
@@ -45,6 +45,6 @@ This conflict motivated us to seek out a solution, the open source fork of RoboV
 <tr>
 <td>NF6</td>
 <td> iOS Version(s)</td>
-<td>We will be supporting iOS versions 9 - 14.</td>
+<td>We will be supporting iOS versions 9 - 14</td>
 </tr>
 </tbody></table>
