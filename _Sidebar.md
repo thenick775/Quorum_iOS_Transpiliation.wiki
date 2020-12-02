@@ -3,7 +3,7 @@
 * [Creating and Running a Quorum Application][highsum]
 * [Running on a Physical Device][physdev]
 * [Additions to Project File Structure][struc]
-* [Generating C/C++ Natives][natives]
+* [Generating C Language Natives][natives]
 * [Known Bugs][bugs]
 * [To Do][todo]
 * [Acknowledgements][ack]
