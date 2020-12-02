@@ -20,31 +20,37 @@ This conflict motivated us to seek out a solution, the open source fork of RoboV
 <tbody><tr>
 <td>NF1</td>
 <td> Xcode</td>
-<td>This application is used to sign the code for running on a real device, along with compilation of natives. It will link a signing certificate tied to an apple id, to the app id defined in the Robovm properties file. Current tested versions: Xcode 10 - 12</td>
+<td>This application is used to sign the code for running on a real device, along with compilation of natives. It will link a signing certificate tied to an apple id, to the app id defined in the Robovm properties file. Current tested versions: Xcode 10 - 12.</td>
 </tr>
 <tr>
 <td>NF2</td>
 <td> Cmake</td>
-<td>This application is used for Xcode project generation, related to native C/C++ code base compilation. Current tested version: Cmake 3.18.4</td>
+<td>This application is used for Xcode project generation, related to native C/C++ code base compilation</td>
 </tr>
 <tr>
 <td>NF3</td>
-<td> Java Version</td>
-<td>We will support bytecode transpilation for Java JDK 1.8, the same specification as Quorum outputs</td>
+<td> Quorum Studio</td>
+<td>This is the integrated development environment for Quorum, managing compilation and project generation</td>
 </tr>
 <tr>
 <td>NF4</td>
+<td> Java Version</td>
+<td>We will support bytecode transpilation for Java JDK 1.8, the same specification as Quorum outputs.</td>
+</tr>
+<tr>
+<td>NF5</td>
 <td> Robovm Gradle Plugin</td>
 <td>This plugin defines the tasks needed to interact with the robovm compiler. Current tested version: 2.3.10-SNAPSHOT</td>
 </tr>
 <tr>
-<td>NF5</td>
+<td>NF6</td>
 <td> Operating System</td>
 <td>Guaranteed support for OS X Catalina, and Big Sur</td>
 </tr>
 <tr>
-<td>NF6</td>
+<td>NF7</td>
 <td> iOS Version(s)</td>
-<td>We will be supporting iOS versions 9 - 14.2</td>
+<td>We will be supporting iOS versions 9 - 14.</td>
 </tr>
 </tbody></table>
+
