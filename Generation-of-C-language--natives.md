@@ -27,7 +27,7 @@ To begin, delete all auto generated files/folders present in the `xcode_all_nati
             |--ios_cmake
 
 
-Now that all the generated content has been removed, we can issue the cmake generation command (note paths must be modified, full path required for toolchain file):
+Now that all the generated content has been removed, we can issue the cmake generation command within the `xcode_all_natives_v2allcmake` folder (note paths must be modified, full path required for toolchain file):
 
 `/Applications/CMake.app/Contents/bin/cmake -G Xcode ./freetype-2.5.5/CMakeLists.txt -DCMAKE_TOOLCHAIN_FILE=/Users/nickvancise/Desktop/xcode_all_natives_v2allcmake/ios_cmake/iOS.cmake -B.`
 
