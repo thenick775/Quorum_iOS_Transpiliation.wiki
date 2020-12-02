@@ -31,6 +31,8 @@ Now that all the generated content has been removed, we can issue the cmake gene
 
 `/Applications/CMake.app/Contents/bin/cmake -G Xcode ./freetype-2.5.5/CMakeLists.txt -DCMAKE_TOOLCHAIN_FILE=/Users/nickvancise/Desktop/xcode_all_natives_v2allcmake/ios_cmake/iOS.cmake -B.`
 
+If you encounter an error related to the `CmakeCache.txt`, simply delete it as it will be regenerated.
+
 Explanation: 
 
 This command uses my local cmake (present from the Cmake Application) to generate an Xcode project, based on the modified CmakeLists.txt present in the freestyle-2.5.5 directory. I also specify the toolchain file using `-DCMAKE_TOOLCHAIN_FILE`, and specify the build directory to be `.` (xcode_all_natives_v2allcmake) using the `-B` flag. This packages the project in a single directory, the one containing the source files. After running this command, an Xcode project and the supporting structure is generated for our C/C++/Objective-C source files.
