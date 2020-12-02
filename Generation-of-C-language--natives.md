@@ -27,8 +27,22 @@ To begin, delete all auto generated files/folders present in the `xcode_all_nati
             |--ios_cmake
 
 
-Now that all the generated content has been removed, we can issue the cmake generation command:
+Now that all the generated content has been removed, we can issue the cmake generation command (note paths must be modified, full path required for toolchain file):
 
 `/Applications/CMake.app/Contents/bin/cmake -G Xcode ./freetype-2.5.5/CMakeLists.txt -DCMAKE_TOOLCHAIN_FILE=/Users/nickvancise/Desktop/xcode_all_natives_v2allcmake/ios_cmake/iOS.cmake -B.`
 
 Explanation: 
+
+This command uses my local cmake (present from the Cmake Application) to generate an Xcode project, based on the modified CmakeLists.txt present in the freestyle-2.5.5 directory. I also specify the toolchain file using `-DCMAKE_TOOLCHAIN_FILE`, and specify the build directory to be `.` (xcode_all_natives_v2allcmake) using the `-B` flag. This packages the project in a single directory, the one containing the source files. After running this command, an Xcode project and the supporting structure is generated for our C/C++/Objective-C source files.
+
+Now from the command line within the `xcode_all_natives_v2allcmake` folder, we can run the build commands, using the xcodebuild utility.
+
+```
+For a simulator:
+     xcodebuild -project "allnativesv2.xcodeproj" -target "ALL_BUILD" -sdk iphonesimulator -destination 'platform=iOS Simulator,name=iPhone 8,OS=9.1'
+```
+
+```
+For a physical connected device:
+    xcodebuild -project "allnativesv2.xcodeproj" -destination "platform=iOS,name=nick vancise's iPhone,OS=13.6"
+```
