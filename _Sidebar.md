@@ -5,6 +5,7 @@
 * [Running on a Physical Device][physdev]
 * [Known Bugs][bugs]
 * [To Do][todo]
+* [Acknowledgements][ack]
 
 [home]: https://github.com/thenick775/Quorum_iOS_Transpiliation/wiki/Home
 [techdocs]: https://github.com/thenick775/Quorum_iOS_Transpiliation/wiki/Creating-and-Running-a-Quorum-Application-on-iOS
@@ -12,3 +13,4 @@
 [bugs]: https://github.com/thenick775/Quorum_iOS_Transpiliation/wiki/Known-Bugs
 [natives]: https://github.com/thenick775/Quorum_iOS_Transpiliation/wiki/Generation-of-C-language--natives
 [todo]: https://github.com/thenick775/Quorum_iOS_Transpiliation/wiki/TO-DO
+[ack]: https://github.com/thenick775/Quorum_iOS_Transpiliation/wiki/Acknowledgements
