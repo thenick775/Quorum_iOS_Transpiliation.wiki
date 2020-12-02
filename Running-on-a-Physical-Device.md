@@ -16,10 +16,16 @@ To set up automatic management of certificates and signing for a Quorum RoboVM p
   `app.id=org.quorumlanguage`
 * Select a `team`, `provisioning profile`, and `Signing Certificate`. Some of these may be generated and filled in when selecting a team.
 
+Once this project has been created, and indexed by Xcode, when running on a physical device Xcode is now able to associate the bundle identifier to our app.id, allowing for automatic management of signing and certificates.
+
 Sample screenshots:
 
+<div align="center">  
 
-  <img align="left" src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/xcodeblankproj.png" width="40%" >   
-  <img align="right" src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/robovmprops.png" width="40%" style="float:right; padding-right:100px">
+Blank Xcode Project |  robovm.properties
+:-------------------------:|:-------------------------:
+<img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/xcodeblankproj.png" width="600px" >  |  <img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/robovmprops.png" width="550px" >
+
+</div>
 
 
