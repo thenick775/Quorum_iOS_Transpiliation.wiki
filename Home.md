@@ -29,23 +29,22 @@ This conflict motivated us to seek out a solution, the open source fork of RoboV
 </tr>
 <tr>
 <td>NF3</td>
-<td> Operating System</td>
-<td>Guaranteed support for OS X Catalina, and Big Sur</td>
-</tr>
-<tr>
-<td>NF4</td>
 <td> Java Version</td>
 <td>We will support bytecode transpilation for Java JDK 1.8, the same specification as Quorum outputs.</td>
 </tr>
 <tr>
-<td>NF5</td>
+<td>NF4</td>
 <td> Robovm Gradle Plugin</td>
 <td>This plugin defines the tasks needed to interact with the robovm compiler. Current tested version: 2.3.10-SNAPSHOT</td>
+</tr>
+<tr>
+<td>NF5</td>
+<td> Operating System</td>
+<td>Guaranteed support for OS X Catalina, and Big Sur</td>
 </tr>
 <tr>
 <td>NF6</td>
 <td> iOS Version(s)</td>
 <td>We will be supporting iOS versions 9 - 14.</td>
 </tr>
-</tbody>
-</table>
+</tbody></table>
