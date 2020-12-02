@@ -31,6 +31,8 @@ Meaning that we can also manually issue the gradle command to launch on a connec
 
 After running these commands, if specified your simulator is launched, and then the app is installed onto the specified device.
 
+[RoboVM Gradle Command Line Reference](https://github.com/robovm/robovm-gradle-plugin)
+
 Example screenshots:
 <div align="center">  
 
