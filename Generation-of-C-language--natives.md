@@ -51,3 +51,5 @@ To fill out the destination flag, you can use these utilities to find which devi
 * `instruments -s devices`
 * `xcrun xctrace list devices`
 
+After running this command(s), the resulting static archive will be located in either `xcode_all_natives_v2allcmake/Debug-iphonesimulator` or `xcode_all_natives_v2allcmake/Debug-iphoneos` depending upon which type of device it was built for.
+
