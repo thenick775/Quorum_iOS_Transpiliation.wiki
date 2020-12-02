@@ -1,1 +1,12 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque ex nisl, dictum vitae consectetur non, tristique ut odio. Suspendisse vitae arcu vel metus pretium elementum sodales eu arcu. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce eleifend libero lectus, et fringilla sapien tincidunt sed. Duis interdum bibendum eros placerat consectetur. In mi risus, tempor quis dui non, luctus hendrerit lacus. Nunc vehicula quam tellus, a posuere arcu finibus a. Quisque id aliquam dui. Phasellus sit amet mauris nunc. In hac habitasse platea dictumst.
+This step in the project automation and creation was arguably the more complex portion, being how Quorum code calls down to natively written functions interacting with the iOS operating system. 
+
+Much of this code was already in place, but was spread out among various archive files and was hard to recompile and move between machines.
+
+In summary before getting into the details, what I did here was take the Xcode and cmake projects incorporated in the following static archive files:
+* libGameEngineCPlugins.a
+* libfreetype.a
+* libObjectAL.a
+
+And merged these into a single compact cmake project, that is capable of generating the Xcode project needed to compile for iOS architectures.
+
+This was necessary as we required the ability to compile for different devices, being simulators and physical devices, while also having control over which version of iOS we were targeting.
