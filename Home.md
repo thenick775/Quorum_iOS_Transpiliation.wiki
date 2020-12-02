@@ -25,7 +25,7 @@ This conflict motivated us to seek out a solution, the open source fork of RoboV
 <tr>
 <td>NF2</td>
 <td> Cmake</td>
-<td>This application is used for Xcode project generation, related to native C/C++ code base compilation</td>
+<td>This application is used for Xcode project generation, related to native C/C++ code base compilation Current tested version: 3.18.4</td>
 </tr>
 <tr>
 <td>NF3</td>
@@ -35,7 +35,7 @@ This conflict motivated us to seek out a solution, the open source fork of RoboV
 <tr>
 <td>NF4</td>
 <td> Java Version</td>
-<td>We will support bytecode transpilation for Java JDK 1.8, the same specification as Quorum outputs.</td>
+<td>We will support bytecode transpilation for Java JDK 1.8, the same specification as Quorum outputs</td>
 </tr>
 <tr>
 <td>NF5</td>
@@ -50,7 +50,7 @@ This conflict motivated us to seek out a solution, the open source fork of RoboV
 <tr>
 <td>NF7</td>
 <td> iOS Version(s)</td>
-<td>We will be supporting iOS versions 9 - 14.</td>
+<td>We will be supporting iOS versions 9 - 14.2</td>
 </tr>
 </tbody></table>
 
