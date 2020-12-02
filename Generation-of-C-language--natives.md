@@ -10,7 +10,7 @@ In summary before getting into the details, what I did here was take the Xcode a
 
 And merged these into a single compact cmake project, that is capable of generating the Xcode project needed to compile for iOS architectures.
 
-This was necessary as we required the ability to compile for different devices, being simulators and physical devices, while also having control over which version of iOS we target.
+This was necessary as we required the ability to compile for different devices, being simulators and physical devices, while also having control over which version of iOS we target. The source code for these native packages was modified slightly to cope with the new project structure, where most edits were to imports.
 
 ### Regenerating natives on your machine
 
