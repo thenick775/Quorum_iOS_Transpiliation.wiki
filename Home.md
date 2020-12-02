@@ -45,6 +45,6 @@ This conflict motivated us to seek out a solution, the open source fork of RoboV
 <tr>
 <td>NF6</td>
 <td> iOS Version(s)</td>
-<td>We will be supporting iOS versions 9 - 14</td>
+<td>We will be supporting iOS versions 9 - 14.2</td>
 </tr>
 </tbody></table>
