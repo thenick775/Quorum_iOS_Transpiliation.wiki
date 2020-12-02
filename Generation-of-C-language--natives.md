@@ -14,7 +14,7 @@ This was necessary as we required the ability to compile for different devices, 
 
 ### Regenerating natives on your machine
 
-To begin, delete all auto generated files/folders present in the `xcode_all_natives_v2allcmake` folder. Your directory structure should now only contain the following:
+To begin, delete all auto generated files/folders present in the `xcode_all_natives_v2allcmake` folder. Your directory structure should now only contain the following folders:
 
        |-xcode_all_natives_v2allcmake
    
