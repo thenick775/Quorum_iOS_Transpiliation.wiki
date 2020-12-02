@@ -1,5 +1,5 @@
 ### Introduction
-This step in the project automation and creation was arguably the more complex portion, being how Quorum code calls down to natively written functions interacting with the iOS operating system. 
+This step in the project automation and creation was arguably the more complex portion, being how Quorum code calls down to natively written functions, some interacting with the iOS operating system, through JNI. 
 
 Much of this code was already in place, but was spread out among various archive files and was hard to recompile and move between machines.
 
