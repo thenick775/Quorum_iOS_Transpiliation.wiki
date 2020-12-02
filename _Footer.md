@@ -1,0 +1,1 @@
+A big thanks to Dr. Stefik and the Quorum Language Team. You helped further my knowledge and made getting the project to this stage possible.
