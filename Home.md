@@ -1,4 +1,4 @@
-# Welcome to the Quorum_iOS_Transpiliation wiki!
+# Welcome to the Quorum iOS Transpiliation wiki!
 
 This was done as my Senior Design Project for CS 472, at the University of Las Vegas, Nevada.
 
