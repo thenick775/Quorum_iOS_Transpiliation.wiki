@@ -46,3 +46,8 @@ For a simulator:
 For a physical connected device:
     xcodebuild -project "allnativesv2.xcodeproj" -destination "platform=iOS,name=nick vancise's iPhone,OS=13.6"
 ```
+
+To fill out the destination flag, you can use these utilities to find which devices are installed, and their names:
+* `instruments -s devices`
+* `xcrun xctrace list devices`
+
