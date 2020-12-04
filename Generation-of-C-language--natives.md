@@ -49,6 +49,8 @@ For a physical connected device:
     xcodebuild -project "allnativesv2.xcodeproj" -destination "platform=iOS,name=nick vancise's iPhone,OS=13.6"
 ```
 
+Note: A device `UUID` may be used to specify the target device instead of using `name` within the destination flag, [reference](https://mokacoding.com/blog/xcodebuild-destination-options/).
+
 This is how Quorum Studio is generating these files under the hood, where this can also be achieved with the Cmake GUI application, in combination with opening the generated Xcode project and compiling manually.
 
 To fill out the destination flag, you can use these utilities to find which devices are installed, and their names:
