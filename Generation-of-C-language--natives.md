@@ -67,3 +67,18 @@ Sample screenshot after generation:
 <img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/finalnatives.png" height="450px">
 
 </div>
+
+
+### Main Cmake Modifications
+
+The main additions to the [CMakeLists.txt](https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/xcode_all_natives_v2allcmake/freetype-2.5.5/CMakeLists.txt) consist of the addition of our required source header files, and the source files themselves as shown in Figures 1 and 2 respectively. This is where any future C/C++/Objective-C native code additions should be added.
+
+<div align="center"> 
+
+Figure 1 |  Figure 2 
+:-------------------------:|:-------------------------:|
+<img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/cmakeincludemod.png" width="500px"> |  <img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/cmaksourcemod.png" width="400px">
+
+</div>
+
+In addition to this, several other modifications were made, such as defining the `CMAKE_C_FLAGS` and the `CMAKE_CXX_FLAGS` in the CMakeLists.txt, as this suppressed some errors in the C flags being passed to clang. In the toolchain file ([.../xcode_all_natives_v2allcmake/ios_cmake/iOS.cmake](https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/xcode_all_natives_v2allcmake/ios_cmake/iOS.cmake)) the iOS arch was also adjusted from 32 bit i-386 to 64 bit architectures using $(ARCHS_STANDARD).
