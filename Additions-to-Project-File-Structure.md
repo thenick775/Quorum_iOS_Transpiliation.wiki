@@ -8,7 +8,7 @@
 
 ## In Depth Summary
 
-* `.../Mac/build.gradle` [This file](https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/Physics3DApplicationSoundFromFile/Run/Mac/build.gradle) defines the RoboVM gradle and compiler version we are using, along with defining the ios subproject and its dependencies
+* `.../Mac/build.gradle` [This file](https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/Physics3DApplicationSoundFromFile/Run/Mac/build.gradle) defines and integrates into our system the RoboVM gradle and compiler version we are using, along with defining the ios subproject and its dependencies
 
 * `.../Mac/ios/build.gradle` [This file](https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/Physics3DApplicationSoundFromFile/Run/Mac/ios/build.gradle) defines an empty robovm configuration, along with our Quorum file dependencies
 
