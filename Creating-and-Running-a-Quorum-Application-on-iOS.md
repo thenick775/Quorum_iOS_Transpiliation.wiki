@@ -1,8 +1,12 @@
 Much of the project structure generation and internal commands are now handled by Quorum Studio, allowing for a one button configuration and send. 
 
-<div align="center"> 
+Configuration of native compilation and external resources are managed through `Edit->Edit Project Properties`, as shown below.
 
-<img src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/Screen%20Shot%202020-11-19%20at%201.15.13%20PM.png" height="450px">
+<div align="center">  
+
+Mobile Configuration |  Send to iOS Button
+:-------------------------:|:-------------------------:
+<img float="left" src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/mobileconfig.png" height="450px"> | <img float="left" src="https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/graphics/Screen%20Shot%202020-11-19%20at%201.15.13%20PM.png" height="450px">
 
 </div>
 
@@ -10,9 +14,9 @@ This "Send to iOS" button does a lot, but in essence this is what Quorum Studio 
 * compiling our Quorum source code to jar files
 * constructing the base gradle project structure and scripts used to invoke the RoboVM compiler
 * creating the robovm xml and properties files used to configure the compiler
-* generating and compiling the native C/C++/Objective-C portion of the Quorum code base
+* generating and compiling the native C/C++/Objective-C portion of the Quorum code base using Xcode and Cmake
 * moving all files to their required locations
-* after all processing has finished, issues the gradle command to launch on a connected device/simulator
+* after all processing has finished, issues the RoboVM gradle command to launch on a connected device/simulator
 
 In addition to this, the [robovm gradle plugin](https://github.com/robovm/robovm-gradle-plugin) is also exposed within the iOS folder through the gradle wrapper located there.
 Meaning that we can also manually issue the gradle command to launch on a connected device/simulator, shown below:
