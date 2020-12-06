@@ -1,6 +1,6 @@
 # Table of Contents
 * [Home][home]
-* [Creating and Running a Quorum Application][highsum]
+* [Creating and Running a Quorum Application on iOS][highsum]
 * [Running on a Physical Device][physdev]
 * [Additions to Project File Structure][struc]
 * [Generating C Language Natives][natives]
