@@ -16,7 +16,7 @@
 
 * `.../Mac/ios/Jars/...` [This directory](https://github.com/thenick775/Quorum_iOS_Transpiliation/tree/main/Application_Variants/Physics3DApplicationSoundFromFile/Run/Mac/ios/jars) contains our compiled Quorum source code, the standard library, and the standard plugins in jar format
 
-* `.../Mac/ios/natives/liballnatives.a` [This File](https://github.com/thenick775/Quorum_iOS_Transpiliation/tree/main/Application_Variants/Physics3DApplicationSoundFromFile/Run/Mac/ios/natives) is a static archive containing all of our native C/C++/Objective-C code needed to run our application, accessed through JNI
+* `.../Mac/ios/natives/liballnatives.a` [This File](https://github.com/thenick775/Quorum_iOS_Transpiliation/tree/main/Application_Variants/Physics3DApplicationSoundFromFile/Run/Mac/ios/natives) is a static archive containing all of our native C/C++/Objective-C code needed to run our application, accessed through JNI. Use `nm ./liballnatives.a | less` to view method signature contents.
 
 * `.../Mac/ios/robovm.xml` [This file](https://github.com/thenick775/Quorum_iOS_Transpiliation/blob/main/Application_Variants/Physics3DApplicationSoundFromFile/Run/Mac/ios/robovm.xml) contains our compiler configuration for RoboVM. Here we explicitly specify our mainJar containing our main class, our target operating system and architecture, what should be included in the class path, our bundled natives, external resources, weak frameworks to link against, and our plist
 
