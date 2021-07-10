@@ -59,7 +59,7 @@ To fill out the destination flag, you can use these utilities to find which devi
 
 After running this command(s) and compiling the source files, the resulting static archive will be located in either the `xcode_all_natives_v2allcmake/Debug-iphonesimulator` or `xcode_all_natives_v2allcmake/Debug-iphoneos` directory depending upon which type of device it was built for.
 
-Examination of the resulting liballnatives.a static archive with `nm ./liballnatives.a | less` will confirm that all necessary functions are included from our source files, where after they is linked, these functions are now accessible to our Quorum source code on device ([nm Reference](https://sites.ualberta.ca/dept/chemeng/AIX-43/share/man/info/C/a_doc_lib/cmds/aixcmds4/nm.htm#HUlAf11bharr)). 
+Examination of the resulting liballnatives.a static archive with `nm ./liballnatives.a | less` will confirm that all necessary functions are included from our source files, where after they are linked, these functions are now accessible to our Quorum source code on device ([nm Reference](https://sites.ualberta.ca/dept/chemeng/AIX-43/share/man/info/C/a_doc_lib/cmds/aixcmds4/nm.htm#HUlAf11bharr)). 
 
 
 Sample screenshot after generation:
